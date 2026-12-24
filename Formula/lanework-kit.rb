@@ -1,25 +1,25 @@
 class LaneworkKit < Formula
   desc "lwk: fast file, text, structural and session search for coding agents"
   homepage "https://github.com/lanework-dev/kit"
-  version "0.5.0"
+  version "0.5.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/lanework-dev/kit/releases/download/v0.5.0/lanework-kit-aarch64-apple-darwin.tar.xz"
-      sha256 "9dc0ef18a8564a572d5a1c6a7142d76acf267725448c815ccfd5aa1b097098fa"
+      url "https://github.com/lanework-dev/kit/releases/download/v0.5.1/lanework-kit-aarch64-apple-darwin.tar.xz"
+      sha256 "4d8fe2bf279dd5760f9ccb0e2edc42609a114aeeadc03b208d68c49967e2891b"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/lanework-dev/kit/releases/download/v0.5.0/lanework-kit-x86_64-apple-darwin.tar.xz"
-      sha256 "74a839caeef4111cdcc87cad1e9914d127483ab9636b139d1c98fabe5d304638"
+      url "https://github.com/lanework-dev/kit/releases/download/v0.5.1/lanework-kit-x86_64-apple-darwin.tar.xz"
+      sha256 "03c975369c1fad6062d4c0e49300cb67c8355ba1b6f058fca3f8ff339a08ecbc"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/lanework-dev/kit/releases/download/v0.5.0/lanework-kit-aarch64-unknown-linux-musl.tar.xz"
-      sha256 "53ce6a571e4671956a0be40b72e5003573ab993babe7e5f752cb2c8470dd729b"
+      url "https://github.com/lanework-dev/kit/releases/download/v0.5.1/lanework-kit-aarch64-unknown-linux-musl.tar.xz"
+      sha256 "a9ff1f41d2c98bb8a25cc1ad1a85766d20eda61d8987f099f4a3f1530fd29b71"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/lanework-dev/kit/releases/download/v0.5.0/lanework-kit-x86_64-unknown-linux-musl.tar.xz"
-      sha256 "ded75e170f42f90e4c7cb0ee4abf0f07f5be7182d5a7fe114f51ce9919d8d590"
+      url "https://github.com/lanework-dev/kit/releases/download/v0.5.1/lanework-kit-x86_64-unknown-linux-musl.tar.xz"
+      sha256 "c0c4968efd63f7cc67a16fac36cd04b9f46ce8980b3bd11623e11e2a07dec3f3"
     end
   end
   license "MIT"
